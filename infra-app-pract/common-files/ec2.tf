@@ -2,7 +2,8 @@
 
 resource "aws_key_pair" "my_key_pair" {
   key_name   = "${var.env}-app-key"
-  public_key = file("tf-key-pair.pub")
+  public_key = file("tf-key-pair.pub")       # create your own key and use it over here as I have put it in .gitignore
+}
 
   tags = {
     Environment = var.env
